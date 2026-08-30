@@ -1,0 +1,17 @@
+[
+    {
+        "email": "usertest9165@gmail.com",
+        "password": "Password@139",
+        "expected": "success"
+    },
+    {
+        "email": "usertest18650@gmail.com",
+        "password": "Password@741",
+        "expected": "success"
+    },
+    {
+        "email": "validuser@gmail.com",
+        "password": "WrongPassword",
+        "expected": "failure"
+    }
+]
